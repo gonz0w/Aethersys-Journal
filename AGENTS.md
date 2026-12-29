@@ -1,5 +1,7 @@
 # Working in Aethersys-Journal
 
+Journal development is deferred. Await explicit maintainer reactivation.
+
 Read [PROJECT.md](PROJECT.md#start-here), the [pinned method](.agent-temper/METHOD.md),
 the [GitHub profile](.agent-temper/profiles/github.md) and the full selected issue
 and discussion before editing. Resume active ownership first. Issues are the
