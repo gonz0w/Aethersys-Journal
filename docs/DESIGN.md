@@ -35,7 +35,7 @@ public requests responsible for schema changes or publishing.
 | --- | --- |
 | articles, article_revisions | Immutable ID, unique stable slug and GUID, dated revisions. Corrections preserve threads and add a visible note. |
 | projects, article_projects, article_evidence | Preserve tag membership and dated fictional provenance. Reject dangling references. |
-| users, identities, sessions, role_grants | Use the framework package contracts and a unique issuer/subject pair. Keep privileged roles separate from community trust. |
+| users, identities, sessions, role_grants | Use the shared Ternlo Packages contracts through Web adapters and a unique issuer/subject pair. Keep privileged roles separate from community trust. |
 | comments, reports | Foreign keys to permanent IDs. Unique member/submission key. Same key with different content conflicts. |
 | moderation_actions, audit_events | Record actor, reason, transition and time atomically. Restrict access and approve retention before real data. |
 

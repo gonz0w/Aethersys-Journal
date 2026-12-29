@@ -4,6 +4,10 @@ A proposed reference application for [Ternlo Web](https://github.com/gonz0w/Tern
 A guest reads a fictional article, a verified member submits a comment and a
 moderator decides what appears. The existing Aethersys.org site stays independent.
 
+**Deferred by the maintainer.** Keep the backlog and milestones intact. Resume
+only after explicit reactivation and review of the available [shared packages](https://github.com/gonz0w/Ternlo-Packages)
+and browser adapters. No journal work blocks those projects.
+
 **Design stage.** This repository contains the architecture, security requirements
 and execution plan. There is no installable package or running service yet.
 
